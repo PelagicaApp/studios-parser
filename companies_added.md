@@ -1,131 +1,125 @@
 # Companies added
 
-- Added: 122 (115 production companies, 7 tv networks)
-- With logos: 4
-- Refreshed: 1829
+- Added: 116 (116 production companies, 0 tv networks)
+- With logos: 9
+- Refreshed: 1828
 
 ```
 id	type	name	has_logo
-321662	production_company	Beacon Trail Studios	no
-321663	production_company	MTO Films	no
-321664	production_company	Universidad Autónoma del Carmen	no
-321665	production_company	FORVIA	no
-321666	production_company	France Music Et	no
-321667	production_company	Crazy Entertainment	no
-321668	production_company	Janaki Talkies	no
-321669	production_company	Unnis Bees Films	no
-321670	production_company	Craeby Productions	no
-321671	production_company	Reef Entertainment	no
-321672	production_company	Mathambuja Movies	no
-321673	production_company	AVSiMH	no
-321674	production_company	Cinemum	no
-321675	production_company	Don Cornelius Productions	no
-321676	production_company	WDR Jazzline	no
-321677	production_company	Great Global Studios	no
-321678	production_company	Les champs voulus	no
-321679	production_company	Terrible Thrills	no
-321680	production_company	Hi it was all me. This movie drove me crazy but it was fun to make.	no
-321681	production_company	King of Cools	no
-321682	production_company	Inévitable	no
-321683	production_company	Seen Production	yes
-321684	production_company	Road Safety Officers' National Films Committee	no
-321685	production_company	Eye Film & Television Productions	no
-321686	production_company	Morrocco Media	no
-321687	production_company	畅读科技	no
-321688	production_company	Hollywood Fuck Factory	no
-321689	production_company	Oriental Pictures	no
-321690	production_company	Wide Eyed Owl	no
-321691	production_company	SAGU Productions	no
-321692	production_company	刚刚好短剧官方	no
-321693	production_company	VoorDeFilm	no
-321694	production_company	Hosanna Hallelujah	no
-321695	production_company	FriendNineNine	no
-321696	production_company	TV and Radio Complex of the President of the Republic of Kazakhstan	no
-321697	production_company	Montagne En Scène	no
-321698	production_company	Wonderer	no
-321699	production_company	Skunk	no
-321700	production_company	Opel-Film	no
-321701	production_company	Biancafilm	no
-321702	production_company	Legambiente	no
-321703	production_company	AMREF	no
-321704	production_company	Produce Bunka	no
-321705	production_company	Nuova Iniziativa Editoriale	no
-321706	production_company	La Imagen Films	no
-321707	production_company	ماسة للإنتاج الفني السينمائي والتلفزيوني	no
-321708	production_company	TKV Productions	no
-321709	production_company	Seventh Buffalo Movie	no
-321710	production_company	Florczak Productions	no
-321711	production_company	Highway Pictures	no
-321712	production_company	Dapanfilm	no
-321713	production_company	Space Boy Studios	no
-321714	production_company	Graham-Paige Motors Corporation	no
-321715	production_company	Farra Feature Productions	no
-321716	production_company	Aura Tale Studios	no
-321717	production_company	Brain Hug Creative	no
-321718	production_company	ARÇ Production	no
-321719	production_company	StoryBridge Entertainment	no
-321720	production_company	allart films	no
-321721	production_company	Talents des Quartiers	no
-321722	production_company	Mission Locales Occitanie	no
-321723	production_company	TD Philostrate	no
-321724	production_company	Mega64, Inc.	no
-321725	production_company	gaymarz production	no
-321726	production_company	Diya Theatre Productions	no
-321727	production_company	Antarmahal	no
-321728	production_company	Shootingstar Productions	no
-321729	production_company	talkingantzstories	no
-321730	production_company	Listaháskóli Íslands	no
-321731	production_company	Jazzboy Records	yes
-321732	production_company	Pink Media	no
-321733	production_company	Final Frontier Creative LLC	no
-321734	production_company	التجمع الفني	no
-321735	production_company	T.Shari Productions	no
-321736	production_company	Dawn The Cinemas Productions	no
-321737	production_company	Shashidhar Studios Productions	no
-321738	production_company	Blueberry Media	no
-321739	production_company	تيامة للإنتاج الفني والتوزيع	no
-321740	production_company	Static Vision	no
-321741	production_company	Precise Publishing Ltd	no
-321742	production_company	SuperDuper	no
-321743	production_company	Create Media Ventures	no
-321744	production_company	phuuz entertainment	no
-321745	production_company	Foothill Entertainment	no
-321746	production_company	Jager Culture	no
-321747	production_company	Craft Story	no
-321748	production_company	Thousand Percent Productions	no
-321749	production_company	Saxy Turtle Productions	no
-321750	production_company	Producciones SuperDuper	no
-321751	production_company	National Tsing-Hua University	no
-321752	production_company	Penguin kids	no
-321753	production_company	Dai	no
-321754	production_company	Desert Fishbowl LLC	no
-321755	production_company	Studio Pegasus	no
-321756	production_company	الينابيع للإنتاج الفني والتوزيع	no
-321757	production_company	courage!	no
-321758	production_company	Sun Eizō	no
-321759	production_company	Big Strike Films	no
-321760	production_company	C 5ive Tv	no
-321761	production_company	Jaid Entertainment	no
-321762	production_company	Ochre Pictures Pte Ltd	no
-321763	production_company	Coldwater Canyon Pictures	no
-321764	production_company	Black Mansion Films	no
-321765	production_company	长角鹿剧场	no
-321766	production_company	Cine-Universal	no
-321767	production_company	Navegantes Entretenimento	no
-321768	production_company	Cursed Cat Bus	no
-321769	production_company	Olakka Entertainments	no
-321770	production_company	Ozbu Labs	no
-321771	production_company	Produtora Aster	no
-321772	production_company	HBDKS Productions	no
-321773	production_company	Associazione Culturale Conimieiocchi	no
-321774	production_company	Majadera Creativa	yes
-321775	production_company	The Dancing Whale Studio	no
-321776	production_company	Éiru Films	yes
-9808	tv_network	ZOOM	no
-9809	tv_network	Jibek Joly TV	no
-9810	tv_network	Silk Way TV	no
-9811	tv_network	مجموعة رجا	no
-9812	tv_network	الهيئة العامة للإذاعة والتلفزيون السورية	no
-9813	tv_network	الرواد للإنتاج الفني	no
-9814	tv_network	CBS Reality	no
+321777	production_company	Uglyfilms	no
+321778	production_company	Welcome to Hawaii Productions	no
+321779	production_company	Entertainment Integrity	no
+321780	production_company	Cut Snake Productions	no
+321781	production_company	Fresh Prod	yes
+321782	production_company	花颜映画	no
+321783	production_company	Fubon Cultural and Educational Foundation	no
+321784	production_company	KAÏO FILM	yes
+321785	production_company	Mega Moe Film Production	no
+321786	production_company	BBC studios	yes
+321787	production_company	Mass Koncept	no
+321788	production_company	骑士短剧	no
+321789	production_company	Masakita	no
+321790	production_company	西西微剧场	no
+321791	production_company	锦文剧场	no
+321792	production_company	Avril Noir Films	no
+321793	production_company	Lee Hardcastle Productions	no
+321794	production_company	Windows 3.1 Productions	no
+321795	production_company	Joli Mai Productions	no
+321796	production_company	Extreme Film LLC	no
+321797	production_company	Endamol Production	no
+321798	production_company	ألوان للإنتاج والتوزيع الفني	no
+321799	production_company	Kangaroo Court Productions	no
+321802	production_company	Yammamba Production	no
+321803	production_company	Hoggard Films	no
+321804	production_company	Discovery Networks International	no
+321805	production_company	Yayasan KHA Dahlan	yes
+321806	production_company	Lembaga Pariwisata dan Ekonomi Kreatif Pimpinan Pusat Muhammadiyah	yes
+321807	production_company	Studio3	yes
+321808	production_company	حكيم للإنتاج الفني	no
+321809	production_company	Mosfet Films	no
+321810	production_company	Morning Jitters Films	no
+321811	production_company	Colelikula Production	no
+321812	production_company	Homo/Cerasus Studio	no
+321813	production_company	Active Cine Club	no
+321814	production_company	Atlas Animation Studio	no
+321815	production_company	Writing Flair Works	no
+321816	production_company	Paid Vacation	no
+321817	production_company	24 Mile Productions	no
+321818	production_company	Stone Visuals	no
+321819	production_company	Mindset Films NY	no
+321820	production_company	BAKGATOR AB	no
+321821	production_company	Angoya Film	no
+321822	production_company	Septième Lame	no
+321823	production_company	Irontail Pictures	no
+321824	production_company	PaRom Film Production	no
+321825	production_company	Janas Cinema	no
+321826	production_company	Khanza Film Productions	no
+321827	production_company	Toei Educational Films	no
+321828	production_company	Rolan Bykov Foundation	no
+321829	production_company	Ginestra Film AB	no
+321830	production_company	Baldio Filmes	no
+321831	production_company	Untitled Isotope	no
+321832	production_company	D’Goat Films	no
+321833	production_company	Acuarela Films	no
+321834	production_company	Vera Film Company	no
+321835	production_company	Borromée	no
+321836	production_company	Emerald Realm Studios	no
+321837	production_company	Studio Theater "Portrait"	no
+321838	production_company	Cum Deposits	no
+321839	production_company	Mosimedia	no
+321840	production_company	Black and White Media Solutions Private Limited	no
+321841	production_company	Mooji Smile Productions	no
+321842	production_company	Womp Womp Clan Productions	no
+321843	production_company	Zona Cielo Films	no
+321844	production_company	Kinopoi	no
+321845	production_company	Kinoplan	no
+321846	production_company	NTV	no
+321847	production_company	La Malle Group Incorporated	no
+321848	production_company	Copiloto	no
+321849	production_company	Lat&Loe Co Productions	no
+321850	production_company	Afghanisches Kommunikations- und Kulturzentrum e.V.	no
+321851	production_company	Detroit Pistons	no
+321852	production_company	Tale The Ring	no
+321853	production_company	Take The Ring	no
+321854	production_company	Say There There Productions	no
+321855	production_company	ar.co - Centro de Arte e Comunicação Visual	no
+321856	production_company	House of D3vi	no
+321857	production_company	Morgan Maassen Studios	no
+321858	production_company	Scarmiglione Films	no
+321859	production_company	Timm Schröder & Pangea Collective	no
+321860	production_company	Human Generated Studios	no
+321861	production_company	Reel People	no
+321862	production_company	Ace Productions	no
+321863	production_company	Trickfree Production	no
+321864	production_company	Koba Pro	no
+321865	production_company	K.K. Hiroki Eiga	no
+321866	production_company	Remanso Productora Audiovisual	no
+321867	production_company	Baileye Production	no
+321868	production_company	Mystic Visuals Films	no
+321869	production_company	Sabiel Production	no
+321870	production_company	Green Nomad Films	no
+321871	production_company	Auzweke	no
+321872	production_company	Rattlesnake Productions, Inc.	no
+321873	production_company	Albert Lorenzo	no
+321874	production_company	Plushie studios	no
+321875	production_company	Cat Video	no
+321876	production_company	شاميانا للإنتاج الفني	no
+321877	production_company	NBY Productions	no
+321878	production_company	Balangara Films	no
+321879	production_company	Sinerona	yes
+321880	production_company	الرحبة للإنتاج الفني	no
+321881	production_company	Maknatika	yes
+321882	production_company	Beaver Lake Pictures	no
+321883	production_company	الهيئة العامة للإذاعة والتلفزيون السورية	no
+321884	production_company	Sea Around Us	no
+321885	production_company	Rezistor Films	no
+321886	production_company	Tokusatsu Research Institute	no
+321887	production_company	Karasinek Film & Post Prodüksiyon	yes
+321888	production_company	PT Rana Artha Mulia Film	no
+321889	production_company	广东永星荟传媒	no
+321890	production_company	香港永星娱乐国际	no
+321891	production_company	澳门星象电影制作	no
+321892	production_company	Sun Film Entertainment	no
+321893	production_company	Lietkino	no
+321894	production_company	即梦AI	no
 ```
