@@ -1,118 +1,114 @@
 # Companies added
 
-- Added: 109 (107 production companies, 2 tv networks)
-- With logos: 3
-- Refreshed: 1817
+- Added: 105 (104 production companies, 1 tv networks)
+- With logos: 1
+- Refreshed: 1814
 
 ```
 id	type	name	has_logo
-322497	production_company	Joker Universe Productions	no
-322498	production_company	Iran Cinema Industries Development Company	no
-322499	production_company	Road Dog Entertainment	no
-322500	production_company	Scrazner Films	no
-322501	production_company	Arundathi Movies	no
-322502	production_company	timmersive	no
-322503	production_company	Pemerintah Daerah Provinsi Timor Timur	no
-322504	production_company	MW Media	no
-322505	production_company	Bandolero Films	no
-322506	production_company	Nocturnam	no
-322507	production_company	Habi House Productions	no
-322508	production_company	Beat9 Productions	no
-322509	production_company	Apstairs Media	no
-322510	production_company	LLP	no
-322511	production_company	Observatory Aearon Productions	no
-322512	production_company	OPG Films	no
-322513	production_company	Hi-Tech Entertainment	no
-322514	production_company	Gol de Media Cancha A.I.E	no
-322515	production_company	2008	no
-322516	production_company	The Walt Disney Company LATAM	yes
-322517	production_company	LVD Management Corp. Production	no
-322518	production_company	Babylon Gate Films LLC	no
-322519	production_company	Spectaculu	no
-322520	production_company	Spectaculu Escola de Arte e Tecnologia	no
-322521	production_company	LUUME AGENCY	yes
-322522	production_company	Cinetrix	no
-322523	production_company	Seki Productions	no
-322524	production_company	Howler Academy	no
-322525	production_company	Lasso Film	no
-322526	production_company	STJO inc	no
-322527	production_company	Mina Sawa	no
-322528	production_company	Larawan Productions	no
-322529	production_company	CwMedia	no
-322530	production_company	97 Dijital Platform	no
-322531	production_company	Meraki Productions	no
-322532	production_company	Davis Films S.A.	no
-322533	production_company	EthanTainemnt	no
-322534	production_company	EthanTainment	no
-322535	production_company	Rabbitwolf Creative	no
-322536	production_company	Bayerische Rundfunk und Fernsehen	no
-322537	production_company	Rosebud Company	no
-322538	production_company	Good Film That Productions	no
-322539	production_company	Scuola Video di Documentazione Sociale "I Cammelli"	no
-322540	production_company	Ruben Film	no
-322541	production_company	VS Filmworks	no
-322542	production_company	Pluto Productions	no
-322543	production_company	Studio Seafloor	no
-322544	production_company	Bittergrey	no
-322545	production_company	3.6 Studio	yes
-322546	production_company	Moonfleet Studio	no
-322547	production_company	spumgosnary filmes	no
-322548	production_company	Dk Creative Works	no
-322549	production_company	Anyeb Project	no
-322550	production_company	Anyeb Plus	no
-322551	production_company	Brooks & Caesar Entertainment	no
-322552	production_company	Raghavan Productions	no
-322553	production_company	Brazenthic ent	no
-322554	production_company	Cartwheels books	no
-322555	production_company	Leader Entertainment	no
-322556	production_company	Hollandsche Passie	no
-322557	production_company	Les Bordelleuses	no
-322558	production_company	JAM Pictures	no
-322559	production_company	N/A	no
-322560	production_company	N/A	no
-322561	production_company	N/A Pictures	no
-322562	production_company	Fenton Films	no
-322563	production_company	Six Pack Studios	no
-322564	production_company	eyeball2d	no
-322565	production_company	Maker Studios	no
-322566	production_company	Grellong Production Supply	no
-322567	production_company	Out of the purple enterprises	no
-322568	production_company	Heretrosezual television	no
-322569	production_company	Zipper central	no
-322570	production_company	Right joy-con	no
-322571	production_company	Marvelouz TV Originals	no
-322572	production_company	MarvelouzTube TV Originals	no
-322573	production_company	MarvelouzTube Channel	no
-322574	production_company	etceterasquared.tv	no
-322575	production_company	Peaktures films	no
-322576	production_company	Fantasy One Communications	no
-322577	production_company	تلفزيون أبو ظبي	no
-322578	production_company	ens entertainment	no
-322579	production_company	Jenofilmproductions	no
-322580	production_company	Nihon Eiga Seisaku Group	no
-322581	production_company	Filméx Produções	no
-322582	production_company	MOREFUN Studio Group	no
-322583	production_company	Yoyo Books	no
-322584	production_company	Baúna Produções	no
-322585	production_company	Uncanny Trio	no
-322586	production_company	The W. Lawrence Stevens Company	no
-322587	production_company	Exactly Right Media	no
-322588	production_company	PT Citra Lamtoro Gung Persada	no
-322589	production_company	Yayasan Sosial Bhumyamca TNI AL	no
-322590	production_company	McMillan Publications	no
-322591	production_company	Alcohonimos Prodrugtions	no
-322592	production_company	etternal films	no
-322593	production_company	EL RAYO X	no
-322594	production_company	PT Duta Astrindo Film	no
-322595	production_company	PT Asabellina Film	no
-322596	production_company	Dog Remasterizado Productions	no
-322597	production_company	TM Books and Video	no
-322598	production_company	Maquina Films	no
-322599	production_company	Maquina Filmes	no
-322600	production_company	People's Palace Projects	no
-322601	production_company	Associação Indígena Ulupuene	no
-322602	production_company	WM. Horsley Film Labs Inc	no
-322603	production_company	Burning Celluloid	no
-9830	tv_network	FƏQAN DADAŞOV	no
-9831	tv_network	Australian Christian Channel	no
+322604	production_company	LazyMonkey	no
+322605	production_company	光之影剧场	no
+322606	production_company	Outsyders	no
+322607	production_company	Tim Films	no
+322608	production_company	Exclusive producers	no
+322609	production_company	Cinebus productions	no
+322610	production_company	JJML Productions	no
+322611	production_company	唯楚文化	no
+322612	production_company	Zungu Coop	no
+322613	production_company	Jade studio	no
+322614	production_company	Sudarsanam Pictures	no
+322615	production_company	Distillery Entertainment	no
+322616	production_company	Krishna Productions	no
+322617	production_company	Kanser Studios	no
+322618	production_company	Film Erni und Dr. Gero Priemel (EGP)	no
+322619	production_company	Tumor Inc Films	no
+322620	production_company	Metaphor.x	no
+322621	production_company	cinema_glazer	no
+322622	production_company	Thunderbird Productions	no
+322623	production_company	INSANE STUDIO'S	no
+322624	production_company	X-Boys	no
+322625	production_company	Sony Music Entertainment Italy S.p.A.	no
+322626	production_company	Laurie Latham	no
+322627	production_company	time zone sl	no
+322628	production_company	JOMU Story Development	no
+322629	production_company	Kerozen	no
+322630	production_company	Michael C. Collins	no
+322631	production_company	مؤسسة عمان للإنتاج الفني	no
+322632	production_company	Pour Mémoire	no
+322633	production_company	Farsight Studios	no
+322634	production_company	Black Cat Filmworks	no
+322635	production_company	Hasrat Films	no
+322636	production_company	Agora Studios	no
+322637	production_company	Wattpad WEBTOON Studios	no
+322638	production_company	Mike Portnoy e John Petrucci	no
+322639	production_company	Film and Television Institute of Tamilnadu	no
+322640	production_company	A Film By Saravi	no
+322641	production_company	Sherkat Mahdood Film	no
+322642	production_company	Migra Creative Films	no
+322643	production_company	Kadhaineram production	no
+322644	production_company	Chiyoda Eiga	no
+322645	production_company	Idle Hands	no
+322646	production_company	Turtle Productions	no
+322647	production_company	Shreyan Pictures	no
+322648	production_company	Dog Turtle Productions	no
+322649	production_company	Loop	no
+322650	production_company	Lovable Laughs Studios	no
+322651	production_company	L'enfant du milieu	no
+322652	production_company	München Film und Werbe	no
+322653	production_company	Freak Central	no
+322654	production_company	P Dot Studios	no
+322655	production_company	Apricity Productions	no
+322656	production_company	HH Films	no
+322657	production_company	Vinegar Hill Picture Works	no
+322658	production_company	TianProductions	no
+322659	production_company	Rudolf Filmi	no
+322660	production_company	Jay Book Shows	no
+322661	production_company	Jay's Casting Comedy	no
+322662	production_company	SAKHA	no
+322663	production_company	Traverse Cinema Studios	no
+322664	production_company	Jay Book Movies	no
+322665	production_company	Tiver Studios	no
+322666	production_company	Generation Films	no
+322667	production_company	Travel & Trains International	no
+322668	production_company	Meltpur Tiny	no
+322669	production_company	Meltpur Entertainment	no
+322670	production_company	Vaha	no
+322671	production_company	Kana Pictures	no
+322672	production_company	Anet America	no
+322673	production_company	Dots Entertainment	no
+322674	production_company	Gnostica Productions	no
+322675	production_company	Yellow Bike Films	no
+322676	production_company	DCA-Dark2light Films	no
+322677	production_company	Fozmu Studios	no
+322678	production_company	USSR Ministry of Defense Film Studio	no
+322679	production_company	Ermine Productions, Inc.	no
+322680	production_company	Distant Field Productions	no
+322681	production_company	Jae Grind Production	no
+322682	production_company	Starwoman & Accomplices	no
+322683	production_company	SIKAT	no
+322684	production_company	Null Sheen Productions	no
+322685	production_company	Vellichor Literary Magazine	no
+322686	production_company	Unifilm	no
+322687	production_company	Jagdish Mahangi Productions	no
+322688	production_company	PANTEROSOS FILMES	no
+322689	production_company	WR Filmes	no
+322690	production_company	PT Alphabet Film	no
+322691	production_company	GoldMine Studios	no
+322692	production_company	Huanxi Entertainment	yes
+322693	production_company	Cusha Films	no
+322694	production_company	Flywheel Pictures	no
+322695	production_company	Place Practice Productions	no
+322696	production_company	Colors of the Sun Ventures	no
+322697	production_company	Moon Prism Entertainment	no
+322698	production_company	Canton Cinema	no
+322699	production_company	Namiki Production	no
+322700	production_company	UNICEF Damascus Office	no
+322701	production_company	Avanoki Films	no
+322702	production_company	Vapor Films	no
+322703	production_company	中沢プロ	no
+322704	production_company	Shaiz Films	no
+322705	production_company	Dee Jam Studio	no
+322706	production_company	Shaiz Films	no
+322707	production_company	Charles Smiley Presents	no
+9840	tv_network	الجزيرة للاطفال	no
 ```
