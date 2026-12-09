@@ -1,106 +1,114 @@
 # Companies added
 
-- Added: 97 (94 production companies, 3 tv networks)
-- With logos: 3
-- Refreshed: 1811
+- Added: 105 (101 production companies, 4 tv networks)
+- With logos: 6
+- Refreshed: 1834
 
 ```
 id	type	name	has_logo
-322708	production_company	Karma Productions	no
-322709	production_company	Produkcja ale!	no
-322710	production_company	La nueva Televisión	no
-322711	production_company	Iraqi Documentary	no
-322712	production_company	Madras Amateur Films	no
-322713	production_company	شركة الفيحاء للإنتاج الفني	no
-322714	production_company	(주)미디어그룹뮤	no
-322715	production_company	스토리뮤(현-스토리스튜디오 울림)	no
-322716	production_company	Yellowcinema	no
-322717	production_company	Pietro Franzese	no
-322718	production_company	Proyecto Weimar	no
-322719	production_company	Andersson Film & Production	no
-322720	production_company	Legend Production	no
-322721	production_company	Högskolan Dalarna	no
-322722	production_company	Petzi UG Filmproduktion	no
-322723	production_company	Mondrian Entertainment Ltd	no
-322724	production_company	Egmont Publishing	no
-322725	production_company	BNE Films	no
-322726	production_company	Yanez	no
-322727	production_company	Juxta Films	no
-322728	production_company	Didz Squad Studio	no
-322729	production_company	Samkaverse	no
-322730	production_company	DieMar Films	no
-322731	production_company	Triple J Productions	no
-322732	production_company	Archipelago Produductions LLC	no
-322733	production_company	creative statement pictures	no
-322734	production_company	Coho Film	no
-322735	production_company	Images du Sud	no
-322736	production_company	Yellow Flowers	no
-322737	production_company	Leo Projects	no
-322738	production_company	Scene Production	no
-322739	production_company	Dans La Lune Produções	no
-322740	production_company	Team Starkid	no
-322741	production_company	Re: Discovering Memories	no
-322742	production_company	Abe Films	no
-322743	production_company	Believer Media	no
-322744	production_company	Index West Front Film & Video	no
-322745	production_company	Hurbinek	no
-322746	production_company	Indómita Producciones	no
-322747	production_company	bizkid Studios	no
-322748	production_company	Stunts in Motion	no
-322749	production_company	Forme Film	no
-322750	production_company	DreamWorks Films	no
-322751	production_company	L’Artisan Parfumeur	no
-322752	production_company	ESF Producción Audiovisual	no
-322753	production_company	Desert Eagle Films	no
-322754	production_company	BUC Studios	no
-322755	production_company	MO2	yes
-322756	production_company	Hapdong Film Co., Ltd.	no
-322757	production_company	Cul de Sac Films	no
-322758	production_company	LUSEJA Films	no
-322759	production_company	Smouldering Cats	no
-322760	production_company	VF Foundation	no
-322761	production_company	ENNA MUSIC	no
-322762	production_company	Belair Productions	no
-322763	production_company	Zanate Mojado Films	no
-322764	production_company	Films A. Machin	no
-322765	production_company	The Moving Picture's Guild	no
-322766	production_company	PennWest Philm	no
-322767	production_company	Tehran Shahrestan Film	no
-322768	production_company	Edinboro University Players	no
-322769	production_company	Dorius Film	no
-322770	production_company	guerrilla cine y video	no
-322771	production_company	Beyondfilm	no
-322772	production_company	Dark2light Films	no
-322773	production_company	Easter Ring Pictures	no
-322774	production_company	Media Communication Laboratory	no
-322775	production_company	Volt Corporation	no
-322776	production_company	Bee the Burger Productions	no
-322777	production_company	Premiere Bros.	no
-322778	production_company	The Allied Film Company	no
-322779	production_company	Amateur Heads Media	no
-322780	production_company	Educação Adventista	no
-322781	production_company	Eagle Producing Company	no
-322782	production_company	Marion Fairfax Productions	no
-322783	production_company	Mind Blur Productions	no
-322784	production_company	Ultra Studio	no
-322785	production_company	Sullivan Bluth Studios Ireland	no
-322787	production_company	Sullivan Bluth Studios	no
-322788	production_company	kck rcks films	no
-322789	production_company	warrabe	no
-322790	production_company	grr studio	no
-322791	production_company	FilmCow	no
-322792	production_company	Lollybag Films	no
-322794	production_company	Ground Level Productions	no
-322795	production_company	V Studios	no
-322796	production_company	The Studio (MKBHD)	no
-322797	production_company	Disko Laser Filmes	no
-322798	production_company	Mahzen Media	no
-322799	production_company	Net Yapım	no
-322800	production_company	Nanouk Films	no
-322801	production_company	Bad Weather Films	no
-322802	production_company	Apple Computer Japan	no
-322803	production_company	Achievar Media	no
-9841	tv_network	TVF International	no
-9842	tv_network	PLAYX	yes
-9843	tv_network	Kocoro	yes
+322804	production_company	npsp.film	no
+322805	production_company	Asabawood	no
+322806	production_company	Cam-Mat Entertainment	no
+322807	production_company	Evolutionary Picture	no
+322808	production_company	Kolinette Filmindustri	no
+322809	production_company	İstanbul Sinema Evi	no
+322810	production_company	ATDR Yapım	no
+322811	production_company	Sensory Ocean Films	no
+322812	production_company	Lentillebioptique	no
+322813	production_company	Tengent	no
+322814	production_company	Osom Studios	no
+322815	production_company	Eye in the Sky Productions	no
+322816	production_company	V2S Production And Entertainment	no
+322817	production_company	kinochi bola	no
+322818	production_company	Street Light Pictures	no
+322819	production_company	2nd City Films	no
+322820	production_company	Crusho Ltd	no
+322821	production_company	Cheyenne Summer Media LLC	no
+322822	production_company	Amarga	no
+322823	production_company	Vinod Films	no
+322824	production_company	Stoked Ember Productions	no
+322825	production_company	Schenk Studio	no
+322826	production_company	Matthew Bennett	no
+322827	production_company	Pääesikunta	no
+322828	production_company	Keuruun kaupunki	no
+322829	production_company	John P. Productions	no
+322830	production_company	Camion Record / Lunapark	no
+322831	production_company	Christian Digital Media	no
+322832	production_company	Happy Planet Films	no
+322833	production_company	G Pro	no
+322834	production_company	MadDawg Productions	no
+322835	production_company	Night Flight	no
+322836	production_company	Anagram Norge	no
+322837	production_company	Menacing Studios	no
+322838	production_company	Liquid Production	yes
+322839	production_company	Good Morning Be Careful	no
+322840	production_company	The Bedford College Group	no
+322841	production_company	LUMINA	no
+322842	production_company	روي للإنتاج الفني	no
+322843	production_company	Alexander Schukoff-Film	no
+322844	production_company	This January	no
+322845	production_company	IISS Majorana BARI	no
+322846	production_company	Birds & Bells Filmproduktion	no
+322847	production_company	D. M. Productions	no
+322848	production_company	A Jake And Nat Film	no
+322849	production_company	Switchback Productions	no
+322850	production_company	Karthikeya Creations	no
+322851	production_company	Full Moon Artists	yes
+322852	production_company	UOMOTV	no
+322853	production_company	Blood Hound Production	no
+322856	production_company	William Mix Productions	no
+322857	production_company	Bennett Productions	no
+322858	production_company	Fun Projects (재미난 프로젝트)	no
+322859	production_company	Cinema Symphonys, Inc.	no
+322860	production_company	Honest Villain	no
+322861	production_company	GobeyGongo	no
+322862	production_company	On A Roll	no
+322863	production_company	MarvelouzTube	no
+322864	production_company	Out of the purple Enterprises	no
+322865	production_company	Right Joy-Con	no
+322866	production_company	Entertain Me Productions	no
+322867	production_company	878 Producciones	no
+322868	production_company	LVproductions	yes
+322869	production_company	JermaFilm	no
+322870	production_company	Aucune lol	no
+322871	production_company	Frederick Douglass Film Company	no
+322872	production_company	Inhaus Films	no
+322873	production_company	gazi mahallesi alevileri	no
+322874	production_company	Mo Chara Pictures	no
+322875	production_company	Nazariq	no
+322877	production_company	Koch Lorber	no
+322878	production_company	DG Myndasögur	no
+322879	production_company	Jaro Teslar	no
+322880	production_company	Studio AWAKE	no
+322881	production_company	Macis Productions	no
+322882	production_company	Kursha Films	yes
+322883	production_company	Chilly Studios	no
+322884	production_company	Young Women’s Film Academy	no
+322885	production_company	Videokraft	no
+322886	production_company	Classic X Collection	no
+322887	production_company	Cine Front Pro	no
+322888	production_company	Schlock Productions	no
+322889	production_company	Pemko Banjarmasin	yes
+322890	production_company	CHOICEFILMZ	no
+322891	production_company	SkFilms Margarita	no
+322892	production_company	Toska Distribution	no
+322893	production_company	Nova Scotia Community College	no
+322894	production_company	Heracles Productions	no
+322895	production_company	NAACP Venture	no
+322896	production_company	Meynon Media	no
+322897	production_company	Crazy Phoenician Media	no
+322898	production_company	The Rec League	no
+322899	production_company	Unnamed Michael De Luca and Pam Abdy Netflix Film Label	no
+322900	production_company	Blue Potato Media	no
+322901	production_company	Nihon Kaen	no
+322902	production_company	Sanyu	no
+322903	production_company	Ninth Mode	no
+322904	production_company	TacoFilm Productions	no
+322905	production_company	NHK	no
+322906	production_company	Project Merula	no
+322907	production_company	Christmas Tree Studios	no
+9844	tv_network	Faithwave Ministry Network	no
+9845	tv_network	شركة المنبر للإنتاج	no
+9846	tv_network	La Télé	yes
+9847	tv_network	INUbis	no
 ```
