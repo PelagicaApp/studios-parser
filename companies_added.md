@@ -1,114 +1,124 @@
 # Companies added
 
-- Added: 105 (101 production companies, 4 tv networks)
+- Added: 115 (105 production companies, 10 tv networks)
 - With logos: 6
-- Refreshed: 1834
+- Refreshed: 1851
 
 ```
 id	type	name	has_logo
-322804	production_company	npsp.film	no
-322805	production_company	Asabawood	no
-322806	production_company	Cam-Mat Entertainment	no
-322807	production_company	Evolutionary Picture	no
-322808	production_company	Kolinette Filmindustri	no
-322809	production_company	İstanbul Sinema Evi	no
-322810	production_company	ATDR Yapım	no
-322811	production_company	Sensory Ocean Films	no
-322812	production_company	Lentillebioptique	no
-322813	production_company	Tengent	no
-322814	production_company	Osom Studios	no
-322815	production_company	Eye in the Sky Productions	no
-322816	production_company	V2S Production And Entertainment	no
-322817	production_company	kinochi bola	no
-322818	production_company	Street Light Pictures	no
-322819	production_company	2nd City Films	no
-322820	production_company	Crusho Ltd	no
-322821	production_company	Cheyenne Summer Media LLC	no
-322822	production_company	Amarga	no
-322823	production_company	Vinod Films	no
-322824	production_company	Stoked Ember Productions	no
-322825	production_company	Schenk Studio	no
-322826	production_company	Matthew Bennett	no
-322827	production_company	Pääesikunta	no
-322828	production_company	Keuruun kaupunki	no
-322829	production_company	John P. Productions	no
-322830	production_company	Camion Record / Lunapark	no
-322831	production_company	Christian Digital Media	no
-322832	production_company	Happy Planet Films	no
-322833	production_company	G Pro	no
-322834	production_company	MadDawg Productions	no
-322835	production_company	Night Flight	no
-322836	production_company	Anagram Norge	no
-322837	production_company	Menacing Studios	no
-322838	production_company	Liquid Production	yes
-322839	production_company	Good Morning Be Careful	no
-322840	production_company	The Bedford College Group	no
-322841	production_company	LUMINA	no
-322842	production_company	روي للإنتاج الفني	no
-322843	production_company	Alexander Schukoff-Film	no
-322844	production_company	This January	no
-322845	production_company	IISS Majorana BARI	no
-322846	production_company	Birds & Bells Filmproduktion	no
-322847	production_company	D. M. Productions	no
-322848	production_company	A Jake And Nat Film	no
-322849	production_company	Switchback Productions	no
-322850	production_company	Karthikeya Creations	no
-322851	production_company	Full Moon Artists	yes
-322852	production_company	UOMOTV	no
-322853	production_company	Blood Hound Production	no
-322856	production_company	William Mix Productions	no
-322857	production_company	Bennett Productions	no
-322858	production_company	Fun Projects (재미난 프로젝트)	no
-322859	production_company	Cinema Symphonys, Inc.	no
-322860	production_company	Honest Villain	no
-322861	production_company	GobeyGongo	no
-322862	production_company	On A Roll	no
-322863	production_company	MarvelouzTube	no
-322864	production_company	Out of the purple Enterprises	no
-322865	production_company	Right Joy-Con	no
-322866	production_company	Entertain Me Productions	no
-322867	production_company	878 Producciones	no
-322868	production_company	LVproductions	yes
-322869	production_company	JermaFilm	no
-322870	production_company	Aucune lol	no
-322871	production_company	Frederick Douglass Film Company	no
-322872	production_company	Inhaus Films	no
-322873	production_company	gazi mahallesi alevileri	no
-322874	production_company	Mo Chara Pictures	no
-322875	production_company	Nazariq	no
-322877	production_company	Koch Lorber	no
-322878	production_company	DG Myndasögur	no
-322879	production_company	Jaro Teslar	no
-322880	production_company	Studio AWAKE	no
-322881	production_company	Macis Productions	no
-322882	production_company	Kursha Films	yes
-322883	production_company	Chilly Studios	no
-322884	production_company	Young Women’s Film Academy	no
-322885	production_company	Videokraft	no
-322886	production_company	Classic X Collection	no
-322887	production_company	Cine Front Pro	no
-322888	production_company	Schlock Productions	no
-322889	production_company	Pemko Banjarmasin	yes
-322890	production_company	CHOICEFILMZ	no
-322891	production_company	SkFilms Margarita	no
-322892	production_company	Toska Distribution	no
-322893	production_company	Nova Scotia Community College	no
-322894	production_company	Heracles Productions	no
-322895	production_company	NAACP Venture	no
-322896	production_company	Meynon Media	no
-322897	production_company	Crazy Phoenician Media	no
-322898	production_company	The Rec League	no
-322899	production_company	Unnamed Michael De Luca and Pam Abdy Netflix Film Label	no
-322900	production_company	Blue Potato Media	no
-322901	production_company	Nihon Kaen	no
-322902	production_company	Sanyu	no
-322903	production_company	Ninth Mode	no
-322904	production_company	TacoFilm Productions	no
-322905	production_company	NHK	no
-322906	production_company	Project Merula	no
-322907	production_company	Christmas Tree Studios	no
-9844	tv_network	Faithwave Ministry Network	no
-9845	tv_network	شركة المنبر للإنتاج	no
-9846	tv_network	La Télé	yes
-9847	tv_network	INUbis	no
+322908	production_company	Yosef Getachew jojo	no
+322909	production_company	Meiko Select	no
+322910	production_company	Cornerstone Entertainment	no
+322911	production_company	Giovane Film	no
+322912	production_company	Knot Pictures	no
+322913	production_company	VRC Media and Entertainment	no
+322914	production_company	Bristol Milano	no
+322915	production_company	ColoreFilm	no
+322916	production_company	Amazon MGM Studios India	yes
+322917	production_company	Midnight Express	no
+322918	production_company	Schweizerisches Sozialarchiv	no
+322919	production_company	1 Billion Calls	no
+322920	production_company	A Worldwide Films Production	no
+322921	production_company	HDvisutextum	no
+322922	production_company	Traysikel Productions	no
+322923	production_company	Fully Charged Productions (GB)	no
+322924	production_company	Everything Electric Show (GB)	no
+322925	production_company	BroProduction	no
+322926	production_company	Doclights GmbH, NDR Naturfilm	no
+322927	production_company	VGN Studios	no
+322928	production_company	264 Films	no
+322929	production_company	Boxer & Baker	no
+322930	production_company	Billy Yang Films	no
+322931	production_company	KYSETAM Productions	no
+322932	production_company	NDR Naturfilm	no
+322933	production_company	Filmfabrik AG	no
+322934	production_company	Tukan Film Productions Werdenberg GmbH	no
+322935	production_company	Table Productions	no
+322936	production_company	Torian Studios	no
+322937	production_company	Schweizerische Arbeiterbildungszentrale	no
+322938	production_company	Arena Extra	no
+322939	production_company	Alexandros Pavlou	no
+322940	production_company	midgårdskolan	no
+322941	production_company	Leon Kluth Produktion	no
+322942	production_company	Jordiismooi productions	no
+322943	production_company	倍倫企業有限公司	no
+322944	production_company	Division of Health of Missouri	no
+322945	production_company	Zapruder Filmmakers Group	no
+322946	production_company	Galleria Civica di Trento	no
+322947	production_company	شركة المنبر للإنتاج	no
+322948	production_company	Play Your Brand	no
+322949	production_company	Sorta Important Productions	no
+322950	production_company	The Hamid and Christina Moghadam Program in Iranian Studies	no
+322951	production_company	The Bita Daryabari Endowment in Persian Letters	no
+322952	production_company	Ali Kansak Entertainment	no
+322953	production_company	J. D. Arts	no
+322954	production_company	Blossom Street Films	no
+322955	production_company	Fabrice Quagliotti	no
+322956	production_company	Nauta Films	no
+322957	production_company	Occasione Documentaries	no
+322958	production_company	Big Cat Films	no
+322959	production_company	View From the Floor, LLC	no
+322960	production_company	Atlantide Ciné	no
+322961	production_company	Brainbleed Industries	no
+322962	production_company	Prairie FIre	no
+322963	production_company	Filomena Film München	no
+322964	production_company	Young Actors Assembly	no
+322965	production_company	42 West	no
+322966	production_company	Himadri Productions	no
+322967	production_company	Bounce Film (DK)	no
+322968	production_company	Seaweed Pictures	no
+322969	production_company	MN™ Yaradıcılıq Emalatxanası	no
+322970	production_company	Blossom Peak Productions	no
+322971	production_company	This Is Not A Cult Productions	no
+322972	production_company	Toyo Film	no
+322973	production_company	SQRL Productions	no
+322974	production_company	7th Group Office Film	no
+322975	production_company	Noah's Ark Productions	no
+322976	production_company	Polyphème	no
+322977	production_company	Forest Oak Pictures	no
+322978	production_company	Devra Labs	no
+322979	production_company	Grandad Film Company	no
+322980	production_company	Unspeakable Media	yes
+322981	production_company	Unifront	no
+322982	production_company	Houghton Miffin Harcourt Publishing	no
+322983	production_company	This Will Fade!	no
+322984	production_company	TBNR Productions	yes
+322985	production_company	K・P・C	no
+322986	production_company	صول فيلم	no
+322987	production_company	Big Movie Studio	no
+322988	production_company	JANA MEN	no
+322989	production_company	IGOT	no
+322990	production_company	Universidade De Lisboa	no
+322991	production_company	Drome	no
+322992	production_company	i Smile Production	yes
+322993	production_company	Purasangre Producciones	no
+322994	production_company	Jubilee Media	no
+322995	production_company	Left Handed Scissors	no
+322996	production_company	Seasoul Creative	no
+322997	production_company	Maddy Makes Games	no
+322998	production_company	phoenixfilmz	no
+322999	production_company	Nichigen Production	no
+323000	production_company	Towa Kikaku	no
+323001	production_company	Crime House	no
+323002	production_company	Natural Colour Motion Pictures	no
+323003	production_company	Screen Rant	no
+323004	production_company	The National Ballet of Japan	no
+323005	production_company	Canadian Pacific Railway Company	no
+323006	production_company	Soror Luna	no
+323007	production_company	SMMAC Productions	no
+323008	production_company	Spin Master	no
+323009	production_company	Lao Patriotic Front	no
+323010	production_company	Abstract Productions	no
+323011	production_company	家庭活動寫眞會	no
+323012	production_company	William L. Sherrill Feature Corporation	no
+9848	tv_network	NDR	no
+9849	tv_network	terra mater studios	no
+9850	tv_network	National Geographic WILD (ES)	no
+9851	tv_network	Bilibili	no
+9852	tv_network	Bilibili	no
+9853	tv_network	X	no
+9854	tv_network	aspireTV+	no
+9855	tv_network	Xiao Hong Shu	yes
+9856	tv_network	Lente Curta+	yes
+9857	tv_network	https://fod.fujitv.co.jp/title/20is/	no
 ```
