@@ -1,126 +1,156 @@
 # Companies added
 
-- Added: 117 (114 production companies, 3 tv networks)
-- With logos: 2
-- Refreshed: 1845
+- Added: 147 (141 production companies, 6 tv networks)
+- With logos: 10
+- Refreshed: 1848
 
 ```
 id	type	name	has_logo
-323554	production_company	A1 production	no
-323555	production_company	Story Music Film	no
-323556	production_company	Mothership Films	no
-323557	production_company	CUPRA	yes
-323558	production_company	Future Films	no
-323559	production_company	Arrow Rental	no
-323560	production_company	ADN Film	no
-323561	production_company	Deepend Films	no
-323562	production_company	OJ TV	no
-323563	production_company	Sri Lakshmi Devi Productions	no
-323564	production_company	Golab&Wrobel movies	no
-323565	production_company	Anvil Films I	no
-323566	production_company	Usanita Entertainment	no
-323567	production_company	Aryaki Arts	no
-323568	production_company	WFA Pictures	no
-323569	production_company	D’Alpha Legacy Production	no
-323570	production_company	Astro Shaw & Le Mediator Sdn Bhd	no
-323571	production_company	DPM Studios Sdn Bhd	no
-323572	production_company	Hexin Film Company	no
-323573	production_company	11.11 Productions	no
-323574	production_company	SP Solyanykh	no
-323575	production_company	Gheorghita SRL	no
-323576	production_company	Taller Tomavistas	no
-323577	production_company	SUMOMO	no
-323578	production_company	Cinema 4 Latas S.C.	no
-323579	production_company	Landmark Film	no
-323580	production_company	Mantra Film	no
-323581	production_company	PD Distribution	no
-323582	production_company	CerGate Pictures	no
-323583	production_company	Studio H	no
-323584	production_company	Faculdade Federal da Paraíba.	no
-323585	production_company	Wolfshack Films	no
-323586	production_company	Abhiyan Films	no
-323587	production_company	麻豆	no
-323588	production_company	Whale Wolves	no
-323589	production_company	A.C.C.A Productions	no
-323590	production_company	Sree Sree Chitra	no
-323591	production_company	Trident Agency	no
-323592	production_company	Sri Sri Chitra	no
-323593	production_company	Azzurra Films	no
-323594	production_company	Aditya Arts	no
-323595	production_company	CTG Pictures Sdn Bhd	no
-323596	production_company	Deeory Ghor	no
-323597	production_company	Guruvaani Entertainment	no
-323598	production_company	Dim Bom Productions	no
-323599	production_company	Lariat Productions, Inc.	no
-323600	production_company	Ryze Productions	no
-323601	production_company	Raised by Robots	no
-323602	production_company	Vignette Films, Inc.	no
-323603	production_company	Muse Films	no
-323604	production_company	Transcom	no
-323605	production_company	ComedyJOE	no
-323606	production_company	Ricardo Bauleo Producciones	no
-323607	production_company	Super Lion Studio Inc	no
-323608	production_company	Blackmore Productions	no
-323609	production_company	YLE TV2 Teatteriohjelmat	no
-323610	production_company	Damai Pictures Media	no
-323611	production_company	Fenton Studios	no
-323612	production_company	LM Productions!	no
-323613	production_company	Spilloteket	no
-323614	production_company	Pleasure Pictures	no
-323615	production_company	Satya Movies	no
-323616	production_company	Sri Katyayani Creations	no
-323617	production_company	HC Dynamo Pardubice	no
-323618	production_company	Homeland Films	no
-323619	production_company	Foundations For Bridges	no
-323620	production_company	M/S Spoorthy Ads	no
-323621	production_company	gen-z spoorthy films	no
-323622	production_company	A Friends Production	no
-323623	production_company	Devi Film Productions	no
-323624	production_company	Showercap Pictures	no
-323625	production_company	Seven Gravity Collection	no
-323626	production_company	Ordet	no
-323627	production_company	SculptureCenter	no
-323628	production_company	DOCUMENT	no
-323629	production_company	Pittsburgh Post-Gazette	no
-323630	production_company	Atlantic Ridge Productions	no
-323631	production_company	yinka ilori studios	no
-323632	production_company	SoMi Production	no
-323633	production_company	Expert studios	no
-323634	production_company	Alex Beije Films	no
-323635	production_company	الريف للإنتاج والتوزيع الفني	no
-323636	production_company	Padam Productions	no
-323637	production_company	Studio 36k	no
-323638	production_company	PintaRec Producciones	no
-323639	production_company	Josephry Productions	no
-323640	production_company	Simicrane inc	no
-323641	production_company	Zebra Rene	no
-323642	production_company	Filméx Produções	no
-323643	production_company	TGA Productions	no
-323644	production_company	KeeganDavisDP	no
-323645	production_company	Syrian G Entertainment Studios	no
-323646	production_company	Analog Plaza	no
-323647	production_company	Snake Haus Productions	no
-323648	production_company	9UM	no
-323649	production_company	Corazon Filmes	no
-323650	production_company	Rio  travel	no
-323651	production_company	Martian Blueberry	no
-323652	production_company	Rabii Films Productions	no
-323653	production_company	Trueskor	no
-323654	production_company	j music records	no
-323655	production_company	Benefit Monkey	no
-323656	production_company	Peek At This Productions	no
-323657	production_company	Roswell Estudio	no
-323658	production_company	Estudio Sync	no
-323659	production_company	Tridango	no
-323660	production_company	En Alta Films	no
-323661	production_company	Absurdo Producciones	no
-323662	production_company	Corte!	no
-323663	production_company	Cardan Producciones	no
-323664	production_company	Traba Producciones	no
-323665	production_company	Santa Monica Video	no
-323666	production_company	World Wide Video	no
-323667	production_company	JAMS 155 Entertainment	no
-9872	tv_network	قناة الهوية	no
-9873	tv_network	Canal+ First	yes
-9874	tv_network	TXN (JP)	no
+323668	production_company	GreenMoon	no
+323669	production_company	Brathay Trust	no
+323670	production_company	1F productions	no
+323671	production_company	Alab Tagahabi	no
+323672	production_company	SuReel Productions	no
+323673	production_company	FoundDigital Entertainment	no
+323674	production_company	Outcold Productions	no
+323675	production_company	Book Talk Film LLC	no
+323676	production_company	Kampong Film Lab	yes
+323677	production_company	ISBI Tanah Papua	yes
+323678	production_company	Indonesia Art Movement	yes
+323679	production_company	84 East Films	no
+323680	production_company	N47WORKS	no
+323681	production_company	TFA STUDIOS	no
+323682	production_company	TOTI STUDIOS	no
+323683	production_company	Harsis Films	no
+323684	production_company	Collective Historyverse	no
+323685	production_company	Cinesilyo	no
+323686	production_company	Shifting Sands Media	no
+323687	production_company	Fam Jam Media	no
+323688	production_company	Reel Sheet Studios	no
+323689	production_company	Cinemark	yes
+323690	production_company	Cheesecake prod	no
+323691	production_company	Action & Fiction Prod	no
+323692	production_company	EF Film Production	no
+323693	production_company	Tellers Productions	no
+323694	production_company	24pandasfilms	no
+323695	production_company	Welt Films	no
+323696	production_company	White Cloud Company	no
+323697	production_company	footstep film & media	no
+323698	production_company	Muchos Mas	no
+323699	production_company	Elie Rodet Vidal	no
+323700	production_company	MUCHO MAS	no
+323701	production_company	DH Film Service	no
+323702	production_company	Productions Les Hérétiques	no
+323703	production_company	À demeure	no
+323704	production_company	FinistFilm	no
+323705	production_company	Cornwall Climate Care	no
+323706	production_company	Garis Kasar Production	no
+323707	production_company	Garis Kasar	no
+323708	production_company	Serikat Karya Semesta	no
+323709	production_company	Allonsanfàn Films	no
+323710	production_company	Obol Film Club	no
+323711	production_company	Night Sun Pictures	no
+323712	production_company	Kelchin Films	no
+323713	production_company	Candorem	no
+323714	production_company	Cohacy Studio	no
+323715	production_company	A2 Audiovisuals	no
+323716	production_company	مؤسسة الهلال للإنتاج الفني	no
+323717	production_company	Revolution Media Films	no
+323718	production_company	MAAS	no
+323719	production_company	Spearpoint Media	no
+323720	production_company	Videowerk	yes
+323721	production_company	Código Visual	no
+323722	production_company	Wong Ping Animations Lab	no
+323723	production_company	Soul Foundation	no
+323724	production_company	Kadr Film	no
+323725	production_company	Cia das Novidades Excêntricas	no
+323726	production_company	Darks Miranda Entretenimento	no
+323727	production_company	Caos e Lazer	no
+323728	production_company	Sureh Cinema Development Organization	no
+323729	production_company	Notamots	no
+323730	production_company	Les Films du Far	no
+323731	production_company	SCE Productions	no
+323732	production_company	Gartenfilm	no
+323733	production_company	Domino Effect	no
+323734	production_company	LAZER PLUS ENTERTAINMENT	no
+323735	production_company	Gea Films	no
+323736	production_company	Fonofox Films	no
+323737	production_company	Yashil Film	no
+323738	production_company	White Shot Studio	no
+323739	production_company	Concord Pike Productions	no
+323740	production_company	Hemmer Superior Productions Inc.	no
+323741	production_company	Ohls Artistry	no
+323742	production_company	Little Boy Films	no
+323743	production_company	AST	no
+323744	production_company	Photino Science Communications	no
+323745	production_company	Arthur Summereder Filmproduktion	no
+323746	production_company	Ru'Nick Jonas Productions	no
+323747	production_company	Spyglass Productions	no
+323748	production_company	Midway Productions	no
+323749	production_company	Squawk Productions	no
+323750	production_company	Dill35mm	no
+323751	production_company	G59 Records	no
+323752	production_company	La chose à troiss jambes	no
+323753	production_company	سبوت 2000 للإنتاج السنيمائي	no
+323754	production_company	Harbor	no
+323755	production_company	No Shell Film	no
+323756	production_company	أفلام حسين السعداوي	no
+323757	production_company	أكرم حجار	no
+323758	production_company	Brighton 7	no
+323759	production_company	أفلام مركز الصوت والصورة	no
+323760	production_company	High Voltage Productions	no
+323761	production_company	9Marks	no
+323762	production_company	Ordinary	no
+323763	production_company	Mori Films	no
+323764	production_company	A. G. Steen, Inc.	no
+323765	production_company	Fundación "la Caixa"	no
+323766	production_company	Hangar (Centro de Producción e Investigación Artística)	no
+323767	production_company	mumok – Museum moderner Kunst Stiftung Ludwig Wien	no
+323768	production_company	Hive Productions	no
+323769	production_company	Hangar (Centro de Producción e Investigación Artística)	no
+323770	production_company	Creative Critters Cinema	no
+323771	production_company	Trua Motion	no
+323772	production_company	Mofang Theater	yes
+323773	production_company	Truck TOY Productions	no
+323774	production_company	Thamsanqa	no
+323775	production_company	Victorville Film Archives	no
+323776	production_company	Rox Joy	no
+323777	production_company	Laxmi Narasimha Visuals and Sowbhagya Media	no
+323778	production_company	Sinovi Studios Production	no
+323779	production_company	Kunal Chitra	no
+323780	production_company	Captina Films	no
+323781	production_company	Chandelier Ateliers	no
+323782	production_company	paris video home	no
+323783	production_company	Ellipse Animation	no
+323784	production_company	Seahorse Animation	no
+323785	production_company	JPF Productions	no
+323786	production_company	Toutenkartoon (TTK)	no
+323787	production_company	Javatoons Productions	no
+323788	production_company	Amara Productions	no
+323789	production_company	Torn Sprocket Film Productions	no
+323790	production_company	Voodoo Cat Productions	no
+323791	production_company	Greenstar Media	no
+323792	production_company	Silvester Films	no
+323793	production_company	Muyassar & Co.	no
+323794	production_company	Tower & Fane	no
+323795	production_company	Baby pets company	no
+323796	production_company	Paradigma Produções Cinematográficas	no
+323797	production_company	Flávio Ribeiro Nogueira Produções Cinematográficas	no
+323798	production_company	Isomura Group	no
+323799	production_company	Sri Varalakshmi Cine Productions	no
+323800	production_company	Divisionist	no
+323801	production_company	HardyVale Films	no
+323802	production_company	Big Pig Films	no
+323803	production_company	HAMOUD PRODUCTION	no
+323804	production_company	Avalook	no
+323805	production_company	7E productions	no
+323806	production_company	Dark Plexus Productions	no
+323807	production_company	Flaming Pile Pictures	no
+323808	production_company	AM Motion Picture	no
+9875	tv_network	Salto Amsterdam	yes
+9876	tv_network	Télé Liban	no
+9877	tv_network	التلفزيون العربي السوري	no
+9878	tv_network	Jetix	yes
+9879	tv_network	Fox Kids	yes
+9880	tv_network	ERTnews	yes
 ```
