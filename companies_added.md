@@ -1,84 +1,100 @@
 # Companies added
 
-- Added: 75 (73 production companies, 2 tv networks)
-- With logos: 8
-- Refreshed: 1860
+- Added: 91 (91 production companies, 0 tv networks)
+- With logos: 1
+- Refreshed: 1849
 
 ```
 id	type	name	has_logo
-324589	production_company	河南天河电视剧制作中心	no
-324590	production_company	Elokuvatuotanto Mauri Front	no
-324591	production_company	Erotique Entertainment	no
-324592	production_company	Anom Media Corp	no
-324593	production_company	Rajawali Nusantara Indonesia	no
-324594	production_company	Shree Ram Balaji Films	no
-324595	production_company	苞米花短剧	no
-324596	production_company	Heyday Television	no
-324597	production_company	Streuselfilm	no
-324598	production_company	Geister Film	no
-324599	production_company	Turun Gunung Pictures	no
-324600	production_company	Advanced Order Systems	no
-324602	production_company	Filosofilms	no
-324603	production_company	V Cine Studio	no
-324604	production_company	Apofi	no
-324605	production_company	Bellevue Distribution Co., Inc.	no
-324606	production_company	Singapore Economic Development Board (EDB)	no
-324607	production_company	鑫屿文化	no
-324608	production_company	G. D. Films	no
-324609	production_company	Estrela Produções	no
-324610	production_company	Hip Hop Brasil	no
-324611	production_company	Altafonte	no
-324612	production_company	Trasgu	no
-324613	production_company	Cool Name	no
-324614	production_company	WildMedia	no
-324615	production_company	Wounded Buffalo Sound Studios	yes
-324616	production_company	TBS	no
-324617	production_company	Tournez s'il vous plaît Production	no
-324618	production_company	BossWriter Productions	no
-324619	production_company	BossWriterPublishing	no
-324620	production_company	Stade Français Paris	no
-324621	production_company	Red Peter	no
-324622	production_company	Front Company Cinema	yes
-324623	production_company	Left South Productions	yes
-324624	production_company	Hua Pictures	no
-324625	production_company	Giant Bomb	no
-324626	production_company	Hans Seebacher Filmproduktion	no
-324627	production_company	Elite production	no
-324628	production_company	Marathi Movie World	no
-324629	production_company	Church of Satan	no
-324630	production_company	Five Points Productions	no
-324631	production_company	De Avondwinkel Producties	no
-324632	production_company	Aanporunai Creations	no
-324633	production_company	Animaso	no
-324634	production_company	Willoughby's Photo Plays	no
-324635	production_company	Ozark Public Television	no
-324636	production_company	MWE Networks	yes
-324637	production_company	Otsoa Visuals	no
-324638	production_company	FilmLab Content Studio	yes
-324639	production_company	Burgas Productions	no
-324640	production_company	Varan Caraïbe	no
-324641	production_company	Don Cenzo Productions	no
-324642	production_company	Urania	yes
-324643	production_company	BPM Prod	no
-324644	production_company	Théâtre D'Aujourd'hui	no
-324645	production_company	Théâtre Mohammed V (ma)	no
-324646	production_company	HER&HERs	no
-324647	production_company	Hachien LLC (八艶合同会社)	no
-324648	production_company	Innochi Co., Ltd. (株式会社Innochi)	no
-324649	production_company	Sensory Sensitivity Research Institute (感覚過敏研究所)	no
-324650	production_company	:)	no
-324651	production_company	CBC	no
-324652	production_company	Bunch of Amateurs	no
-324653	production_company	Lokekey Productions	no
-324654	production_company	淄博市电影公司	no
-324655	production_company	长影电视部	no
-324656	production_company	长影音像出版社	no
-324657	production_company	齐鲁音像出版社	no
-324658	production_company	ANVISTARA	no
-324659	production_company	American Jyvass Productions	no
-324660	production_company	Nichigei Production	no
-324661	production_company	亭酷剧场	no
-324662	production_company	青眼星瞳剧场	no
-9906	tv_network	Giant Bomb	yes
-9907	tv_network	Antena HD	yes
+324663	production_company	Himig Kayle Production	no
+324664	production_company	Karit Production	no
+324665	production_company	新浪微博	no
+324666	production_company	Xingyuan Tianhua	no
+324667	production_company	Tiandao Zhishan	no
+324668	production_company	PL Film Studio	no
+324669	production_company	Senyu	no
+324670	production_company	矛盾文化	no
+324671	production_company	Koffee Break Pictures	no
+324672	production_company	DAENT	no
+324673	production_company	Prime Film Production	no
+324674	production_company	Bit Fut	no
+324675	production_company	collectif	no
+324676	production_company	Horror Inc.	no
+324677	production_company	Guanghui Film Entertainment	no
+324678	production_company	Ideal	no
+324679	production_company	Shan Productions	no
+324680	production_company	Aras international	no
+324681	production_company	Square Footage	no
+324682	production_company	Esteban Fuentes	no
+324683	production_company	Esteban Films	no
+324684	production_company	Usaha Sama Telefilm Enterprise	no
+324685	production_company	Riaumont transfert S8 1993	no
+324686	production_company	Suite Habana	no
+324687	production_company	mecèna	no
+324688	production_company	Rudolf Noelte Filmproduktion	no
+324689	production_company	Xi'an Xinglu Zhihe Film & Television Culture Communication	no
+324690	production_company	Xi'an Xinglu Zhihe Film	no
+324691	production_company	ANYK Pictures	no
+324692	production_company	Lorenzo Gennai production	no
+324693	production_company	Vernette Films	no
+324694	production_company	The Great Entertainers	no
+324695	production_company	Media Planners	no
+324696	production_company	WanderSquad	no
+324697	production_company	Crystal Clear	no
+324698	production_company	Andrew Ward Productions	no
+324699	production_company	Tara Sri Creative Works	no
+324700	production_company	30-30 Films	no
+324701	production_company	Sri Punniyavathi Ammal Films	no
+324702	production_company	Alas Filmadora Argentina (A.F.A.)	no
+324703	production_company	Bright Box Pictures	no
+324704	production_company	Gatu Filmes	no
+324705	production_company	William H. Clifford Photoplay Co.	no
+324706	production_company	Merit Concept	no
+324707	production_company	Marshmellow Media	no
+324708	production_company	Jemtvproductions	no
+324709	production_company	Panthéon Films	yes
+324710	production_company	Rhythm Creations	no
+324711	production_company	St. Maria Films, LLC	no
+324712	production_company	Zoarial Movies	no
+324713	production_company	Fuh Nuh Funnies	no
+324714	production_company	Crew Casting	no
+324715	production_company	916 Shortfilm	no
+324716	production_company	Alpi Film	no
+324717	production_company	mtr filmproduktion	no
+324718	production_company	AME Aigner Media & Entertainment	no
+324719	production_company	Poekhali	no
+324720	production_company	Same-eYes	no
+324722	production_company	Campion Sneddon	no
+324723	production_company	KortosQ3	no
+324724	production_company	Productora Faro S.A.	no
+324725	production_company	Everyman Production	no
+324726	production_company	Vyond	no
+324727	production_company	Good Idea Productions	no
+324728	production_company	Great Idea Productions	no
+324729	production_company	Concertmedia Producciones	no
+324730	production_company	Hollow Metropolis Films	no
+324731	production_company	Bloomlight Pictures	no
+324732	production_company	Putch Productions	no
+324733	production_company	RubberTapper Production House	no
+324734	production_company	Jubiliance Sdn Bhd	no
+324735	production_company	Prima Ensis Sdn Bhd	no
+324736	production_company	CHATTERBOX	no
+324737	production_company	A D2R Indie	no
+324738	production_company	CV Alam Siwa Film	no
+324739	production_company	Pemda Kodya Ujungpandang	no
+324740	production_company	Creative Heartlands	no
+324741	production_company	Glens Arts Centre	no
+324742	production_company	Leitrim County Council	no
+324743	production_company	woodson productions	no
+324744	production_company	Yi-Ran Creative	no
+324745	production_company	Denouement Studio	no
+324746	production_company	Hotshot Productions	no
+324747	production_company	Joezuu Productions	no
+324748	production_company	Different Day Pictures	no
+324749	production_company	Hansa Entertainment Pvt Ltd	no
+324750	production_company	Seven Bucks Digital Studios	no
+324751	production_company	Role Model Productions	no
+324752	production_company	T29 Studios	no
+324753	production_company	Petty Squabbly Films	no
+324754	production_company	Petty Squabble Films	no
 ```
