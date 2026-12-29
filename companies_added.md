@@ -1,94 +1,99 @@
 # Companies added
 
-- Added: 85 (83 production companies, 2 tv networks)
-- With logos: 2
-- Refreshed: 1845
+- Added: 90 (87 production companies, 3 tv networks)
+- With logos: 3
+- Refreshed: 1863
 
 ```
 id	type	name	has_logo
-324755	production_company	NFN Productions	no
-324756	production_company	J. J. Fleming Productions	no
-324757	production_company	Gypsy Lane Films	no
-324758	production_company	New York Motion Picture Company	no
-324759	production_company	Producciones DiverSOS	no
-324760	production_company	Solvane Films	no
-324761	production_company	Rebellious words	no
-324762	production_company	Sok Film	no
-324763	production_company	Squirrel Park	no
-324764	production_company	Imitation Film Project	no
-324765	production_company	Josip Bepo Karaman	no
-324766	production_company	The University of Auckland Screen Production	no
-324767	production_company	Sissy Wolf Productions	no
-324768	production_company	Empat Ruang Dimensi	no
-324769	production_company	Papatong Production	no
-324770	production_company	Shuttercruz Productions	no
-324771	production_company	How does it feel to not exist Productions	no
-324772	production_company	Wonder Wall Productions	no
-324773	production_company	Think Music Indie	no
-324774	production_company	Netflix	no
-324775	production_company	Mia Media Leipzig GmbH	no
-324776	production_company	OIIA Originals	no
-324777	production_company	Watch Hookline	yes
-324778	production_company	Ken Roberts Productions	no
-324779	production_company	Reppa	no
-324780	production_company	Alka	no
-324781	production_company	سينا فيلم	no
-324782	production_company	Juliusz Zagrodzki i Ska	no
-324783	production_company	Absurda	no
-324784	production_company	Inshot	no
-324785	production_company	Jim Davidson Productions	no
-324786	production_company	Kadhaarsis Production	no
-324787	production_company	新東宝	no
-324788	production_company	Artisan Park Production LLC	no
-324789	production_company	YONKO	no
-324790	production_company	Maša i Taša Produkcija	no
-324791	production_company	ABS Entertainment Payroll Services	no
-324792	production_company	Emerge Business Management, Inc.	no
-324793	production_company	SIM Digital	no
-324794	production_company	On the Mark Media	no
-324795	production_company	Goodbye Forever	no
-324796	production_company	MyCall Films	no
-324797	production_company	Strangers Franchise Productions I	no
-324798	production_company	I Swear	no
-324799	production_company	Bunker Media	no
-324800	production_company	Tasjili	no
-324801	production_company	Kompanija Hargla	no
-324802	production_company	Sri Adi Varaha Productions	no
-324803	production_company	Patch of Blue Productions	no
-324804	production_company	Kevin J. Daniel Films	no
-324805	production_company	Fred Strangebone (GB)	no
-324806	production_company	Gross Development Productions	no
-324807	production_company	Sola Animation	yes
-324808	production_company	BM Pro Media	no
-324809	production_company	HBT LTD	no
-324810	production_company	Third Mountain Productions	no
-324811	production_company	KADACCO Movie Matinee	no
-324812	production_company	Gracified Pictures	no
-324813	production_company	socrates dergi	no
-324814	production_company	GRÜER	no
-324815	production_company	Viesan Media	no
-324816	production_company	Zazian bros	no
-324817	production_company	PIXELROT	no
-324818	production_company	Tencent Animation	no
-324819	production_company	Tencent Video	no
-324820	production_company	Outsider Theatre	no
-324821	production_company	Lokekey	no
-324822	production_company	Motion Box Media	no
-324823	production_company	Radap-Saita Studio	no
-324824	production_company	Storiana Productions	no
-324825	production_company	Stiffler Productions	no
-324826	production_company	Wasp Factory	no
-324827	production_company	PT Citra Umbus Dinamika	no
-324828	production_company	Ismanusa Film Malaysia	no
-324829	production_company	LeComte Films	no
-324830	production_company	Thriller Teller	no
-324831	production_company	JAM8 STUDIO	no
-324832	production_company	Cherry	no
-324833	production_company	Groupe Juste pour rire	no
-324834	production_company	T3 Production House	no
-324835	production_company	GoalTouch Entertainment	no
-324836	production_company	Old World Filmworks	no
-324837	production_company	PT Kidang Telangkas Film	no
-9909	tv_network	Youtube	no
-9910	tv_network	HappyKids	no
+324838	production_company	PT Ceremai Jaya Film	no
+324839	production_company	Banyan Tree Studios	no
+324840	production_company	Bearopics	no
+324841	production_company	JIM (FI)	no
+324842	production_company	Time Studios 12	no
+324843	production_company	Česká televize ve spolupráci s Nadačním fondem Svatovítské varhany	no
+324844	production_company	qarakóz studiosy	no
+324845	production_company	Scout	no
+324846	production_company	Titik Kumpul Production	no
+324847	production_company	Miniprod	no
+324848	production_company	Fo' Shizzle	no
+324849	production_company	Rebellion Animation	no
+324850	production_company	Sylvain Lyve	no
+324851	production_company	Ritual Vision	no
+324852	production_company	Raahim Talpur Films	no
+324853	production_company	Beijing Moyu Film & Media Co., Ltd.	no
+324854	production_company	Eretz Moledet Productions Ltd	no
+324855	production_company	Buenas Noticias	no
+324856	production_company	HaveNice Ent.	no
+324857	production_company	Dear Love Film PVT. LTD.	no
+324858	production_company	Aleta Pictures	yes
+324859	production_company	B2LA Pictures	no
+324860	production_company	Mús & Kött	yes
+324861	production_company	Shadow Studios Film	no
+324862	production_company	MZA Música e Produções Ltda	no
+324863	production_company	Lenoircat Productions	no
+324864	production_company	Neville Clarke Productions	no
+324865	production_company	MOJI MOJI LABEL	no
+324866	production_company	Foxy Foxy Films	no
+324867	production_company	CiAV	no
+324868	production_company	AWA Movies	no
+324869	production_company	Swinging Star Productions	no
+324870	production_company	Pictorhyme Pictures	no
+324871	production_company	Advanced Audiovisual Productions	no
+324872	production_company	SVT Vetenskap	no
+324873	production_company	Corsa Werks	no
+324874	production_company	Pôle Nord Studio	no
+324875	production_company	Guaranteed Pictures, Inc.	no
+324876	production_company	Dailey Productions	no
+324877	production_company	MM Pictures	no
+324878	production_company	ID Agency	no
+324879	production_company	Les Productions Wematin	no
+324880	production_company	Raincheck Pictures	no
+324881	production_company	Cine Clube Viseu	no
+324882	production_company	Tu Fazes Parte	no
+324883	production_company	Município de Mortágua	no
+324884	production_company	Dabster Productions	yes
+324885	production_company	DNA Studios	no
+324886	production_company	KEI Productions	no
+324887	production_company	Kingdom Enterprises International	no
+324888	production_company	Dubloni Oy	no
+324889	production_company	Motomami SL	no
+324890	production_company	Mah Ferraz	no
+324891	production_company	On Locations Media Multimedia	no
+324892	production_company	Zomotion Productions	no
+324893	production_company	Shiv Kala Mandir	no
+324894	production_company	Abril Radiodifusão S/A	no
+324895	production_company	Mars Production	no
+324896	production_company	Nivå Creative	no
+324897	production_company	Portland Film Company	no
+324898	production_company	Zuni Icosahedron	no
+324899	production_company	Fundació Catalunya-La Pedrera	no
+324900	production_company	Kinemaster Animation Television	no
+324901	production_company	butbetterproductions	no
+324902	production_company	Tufts Cafe Productions	no
+324903	production_company	Beer and Smokes Films	no
+324904	production_company	Besicrild Produções	no
+324905	production_company	off the streets productions	no
+324906	production_company	NB filmworks	no
+324907	production_company	The Roald Dahl Foundation	no
+324908	production_company	BBC Omnibus	no
+324909	production_company	Maneirando Films	no
+324910	production_company	ArgonautaProductionsBR	no
+324911	production_company	Kerosene	no
+324912	production_company	SMAN 1 Lembang	no
+324913	production_company	Real Life Network	no
+324914	production_company	Casa de Imagens Cinema e Vídeo	no
+324915	production_company	Liberty Film Manufacturing Company	no
+324916	production_company	Radio Canada Mauricie	no
+324917	production_company	RM Associates	no
+324918	production_company	Worst-case Scenario	no
+324919	production_company	NERUDA PRODUCTION s.r.o.	no
+324920	production_company	Trova Media	no
+324921	production_company	Rumata’ Art Space	no
+324922	production_company	Ripro	no
+324923	production_company	St Albans Cathedral Music Trust	no
+324924	production_company	YAM Productions	no
+9911	tv_network	Specials	no
+9912	tv_network	O.U.A. ProductionTeam	no
+9913	tv_network	Bongo	no
 ```
