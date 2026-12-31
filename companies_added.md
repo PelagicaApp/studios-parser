@@ -1,125 +1,118 @@
 # Companies added
 
-- Added: 116 (106 production companies, 10 tv networks)
-- With logos: 8
-- Refreshed: 1860
+- Added: 109 (106 production companies, 3 tv networks)
+- With logos: 6
+- Refreshed: 1864
 
 ```
 id	type	name	has_logo
-324925	production_company	Halifax Cablevision	no
-324926	production_company	Izzat Corporation Ltd.	no
-324927	production_company	OUT visuals	no
-324928	production_company	Hertsmere Borough Council	yes
-324929	production_company	SUN CINE CITTA	no
-324930	production_company	LP Media	no
-324931	production_company	Canto Onze	no
-324932	production_company	Studio Shepherd	yes
-324933	production_company	alt studio	yes
-324934	production_company	Shortfuse	no
-324935	production_company	Capurro Montal - Argentina Film's	no
-324936	production_company	Desmond Movie Studio Company	no
-324937	production_company	Couture Films	no
-324938	production_company	Agony	no
-324939	production_company	Coconer	no
-324940	production_company	Alemo Films	no
-324941	production_company	Jake Maringoni	no
-324942	production_company	Nido de Urracas	no
-324943	production_company	Sagar originals	no
-324944	production_company	Wham City	no
-324945	production_company	Broadway	no
-324946	production_company	Cantor Dust Lab	no
-324947	production_company	Wahana Pictures	yes
-324948	production_company	Bunny Penguin Overdubs	no
-324949	production_company	Hereafter Studios	no
-324950	production_company	Wein Products, Inc.	no
-324951	production_company	Technical University of Nova Scotia	no
-324952	production_company	Atrezzo Teatro Zamora	no
-324953	production_company	Anima Polaris	no
-324954	production_company	Cartoon Network	no
-324955	production_company	Creative Bridge	no
-324956	production_company	Barnasants	no
-324957	production_company	Persari	no
-324958	production_company	utter productions	no
-324959	production_company	Townie Docs	yes
-324960	production_company	Darna	no
-324961	production_company	La Casa de los Acordes	no
-324962	production_company	Dunas Film	no
-324963	production_company	LazyOzzy Studio	no
-324964	production_company	D'Alessandro Productions	no
-324965	production_company	Amazon Studios	no
-324966	production_company	Sapphire Luna	no
-324967	production_company	Square One Media World	no
-324968	production_company	Winsome Truth, Inc.	no
-324969	production_company	7th Sky Entertainment Presentation	no
-324970	production_company	Anunnaki and Aliens	no
-324971	production_company	Obscure Entertainment (FI)	no
-324972	production_company	Pietscher Film	no
-324973	production_company	Receita dos Astros Produções e Promoções Cinematográficas	no
-324974	production_company	Rosa De Saron Produções	no
-324975	production_company	Tetra film	no
-324976	production_company	Tetra Film	no
-324977	production_company	Mimosa Producciones (MX)	no
-324978	production_company	Michael Forlong Productions	no
-324979	production_company	Clash+	no
-324980	production_company	Red Snow Society	no
-324981	production_company	BONEHOUSE	no
-324982	production_company	Spazju Kreattiv	no
-324983	production_company	3DE	no
-324984	production_company	Okomotion Film Production	no
-324985	production_company	MCM Entertainment	no
-324986	production_company	Mango Tree Media	no
-324987	production_company	THE ASHANTI EMPIRE PRODUCTIONS	no
-324988	production_company	CUT RUSH CREATIVE LABS	no
-324989	production_company	Trondheim kinematografer	no
-324990	production_company	BensoWerks	no
-324991	production_company	Marked For Life	no
-324992	production_company	West Alchemy Film Company	no
-324993	production_company	Maddocks Cartoon Productions	no
-324994	production_company	Royal Albert Hall	no
-324995	production_company	Plum Street Cinematics	no
-324996	production_company	Larkhark Films	no
-324997	production_company	facultad de ciencia politica y relaciones internacionales	no
-324998	production_company	Universidad Nacional de Rosario (UNR)	no
-324999	production_company	Municipalidad de Rosario	no
-325000	production_company	Showgirls Cinema ltd	no
-325001	production_company	Centro Audiovisual Rosario (CAR)	no
-325002	production_company	UAI universidad abierta interamericana	no
-325003	production_company	SATSAID Sindicato Argentino de Televisión, Telecomunicaciones, Servicios Audiovisuales, Interactivos y de Datos.	no
-325004	production_company	Lillias White Room Productions	no
-325005	production_company	Teatro Massimo Bellini Catania	no
-325006	production_company	Cineground	no
-325007	production_company	MXB International	no
-325008	production_company	Laurion Pictures	no
-325009	production_company	Número Dois	no
-325010	production_company	RCD MEDIA	no
-325011	production_company	Tokyo Kanojo FILMS	no
-325012	production_company	Reel Time Productions	no
-325013	production_company	ONTV	no
-325014	production_company	Spice TV	no
-325015	production_company	Soundcity	no
-325016	production_company	Chucha Studios	no
-325017	production_company	方金影视文化传格（北京）股份有限公司	no
-325018	production_company	Chiefy Chiefy Productions	no
-325019	production_company	方金影视文化传播（北京）股份有限公司	no
-325020	production_company	Studio Mishti	no
-325021	production_company	无锡爱江山影视文化有限公司	no
-325022	production_company	BLK MGC Content	no
-325023	production_company	Eastern Media Film Production (H.K.) Limited	no
-325024	production_company	Ram Media Collective	no
-325025	production_company	PlayFrame	no
-325026	production_company	راديو مصر	yes
-325027	production_company	Navlee Media Pty Ltd	no
-325028	production_company	PT Tidar Jaya Film	no
-325029	production_company	Bug Soup Studios	no
-325030	production_company	Ben Aisit	no
-9914	tv_network	FOX	no
-9916	tv_network	TGRT	no
-9917	tv_network	Star TV	no
-9918	tv_network	atv	no
-9919	tv_network	City of West Hollywood’s West Hollywood Public Access (WHPA)	no
-9920	tv_network	Unicanal	no
-9921	tv_network	West Hollywood Public Access (WHPA)	no
-9922	tv_network	Storied	no
-9923	tv_network	PlayFrame	yes
-9924	tv_network	راديو مصر	yes
+325031	production_company	Creaturesque Studios	no
+325032	production_company	Lex	no
+325033	production_company	Big Friendly Swim Podcast	no
+325034	production_company	La Salle Film Society (University of St. La Salle in Bacolod)	no
+325035	production_company	Basta, Prod Ni	no
+325036	production_company	Purple A	no
+325037	production_company	영화사 온	no
+325038	production_company	Disney+	yes
+325039	production_company	RTL Group S.A.	no
+325040	production_company	Maximo Movies	no
+325041	production_company	Superstar Studios	no
+325042	production_company	Sunday Pictures	no
+325043	production_company	Hongsea Film	no
+325044	production_company	MB Films	no
+325045	production_company	Gotfilms	no
+325046	production_company	Le Monde	no
+325047	production_company	March 13th	no
+325048	production_company	sebelastigabelas.so production	no
+325049	production_company	Emily Reed	no
+325050	production_company	Flood Films	no
+325051	production_company	anyma documentaries	no
+325052	production_company	Sea Turtle Creative	no
+325053	production_company	Element Creative Makassar	no
+325054	production_company	Traffic Japan	no
+325055	production_company	B Animation	no
+325056	production_company	3 Bessones AIE	no
+325057	production_company	BRK CENTURY	no
+325058	production_company	777,999 (RDV,CTN)	no
+325059	production_company	Schild Productions GmbH	no
+325060	production_company	Jorge Torregrossa	no
+325061	production_company	Maua produkzioak	no
+325062	production_company	Seven Image	no
+325063	production_company	Filmbox Production	no
+325064	production_company	Mastermind Films	no
+325065	production_company	Kerényi Film	no
+325066	production_company	Kua Non	no
+325067	production_company	Yao Xin Hui Media	yes
+325068	production_company	locomotive media inc	no
+325069	production_company	Inshot	no
+325071	production_company	Bewondr	yes
+325072	production_company	We Are Family	no
+325073	production_company	Feelmar	no
+325074	production_company	IlloJuan	no
+325075	production_company	Poomalai Productions	no
+325076	production_company	Meritis Film AB	no
+325077	production_company	tteamproductions	no
+325078	production_company	MOXI AB	no
+325079	production_company	Documentary and Newsreel Films	no
+325080	production_company	Ramz-Film	no
+325081	production_company	Shreya Films	no
+325082	production_company	GEM Productions LLC	no
+325083	production_company	Talha Studio HD	no
+325084	production_company	It's all in The Mind Productions	no
+325085	production_company	Smoking Fish Productions	no
+325086	production_company	Bunyad Films	no
+325087	production_company	RB Roberto Bonafina	no
+325088	production_company	W.F.F. CELESTYNÓW	no
+325089	production_company	Territoriya	no
+325090	production_company	Noctambule Cinema	no
+325091	production_company	Miss Lexa	no
+325092	production_company	Double-E Studios.	no
+325093	production_company	transliminalmedia	no
+325094	production_company	Coros	no
+325095	production_company	Mercury Studios	no
+325096	production_company	Hyperion Artis Film	no
+325097	production_company	Likeminded Productions (IE)	no
+325098	production_company	Cinelibre Producciones	no
+325099	production_company	Primetime Boxing	yes
+325100	production_company	Franklinstein Films	no
+325101	production_company	Fondation Raymond Devos	no
+325102	production_company	Momus Productions	no
+325103	production_company	Tresenescena	no
+325104	production_company	Megalis Studio	no
+325105	production_company	Pacific Dragon Films	no
+325106	production_company	Em Telas Produções	no
+325107	production_company	Syrreal Cats	no
+325108	production_company	tg STAN	no
+325109	production_company	hyperebene Film GmbH	yes
+325110	production_company	Mohannad Hossam	no
+325111	production_company	Khmson Production (formerly)	no
+325112	production_company	MAKI Media	no
+325113	production_company	Topetudo Productions	no
+325114	production_company	FixelStory	no
+325115	production_company	Snowball VFX	no
+325116	production_company	Northwood Pictures	no
+325117	production_company	SPACE SUDAN	no
+325118	production_company	Settembrini Films	no
+325119	production_company	John Dunsworth Productions, Inc	no
+325120	production_company	Les Productions Malouhu	no
+325121	production_company	Basement Goodband	no
+325122	production_company	Chengdu Jingbie Youzhi Film	no
+325123	production_company	Entervision Films	no
+325124	production_company	Ligatura Films	no
+325125	production_company	The Lin Concept	no
+325126	production_company	subroc studios	no
+325127	production_company	Ashley Lyle	no
+325128	production_company	Bart Nickerson	no
+325129	production_company	luisgarciafilms	no
+325130	production_company	Lord Zane Productions	no
+325131	production_company	PT Simufat Film	no
+325132	production_company	famicon	no
+325133	production_company	V&S Entertainment	no
+325134	production_company	Popcast (NYT)	no
+325135	production_company	Meli Pictures	no
+325136	production_company	Pula Bakgaga Media	no
+325137	production_company	MTR Entertainment	no
+9925	tv_network	TV360	no
+9926	tv_network	Hop! Channel	yes
+9927	tv_network	Roku	no
 ```
