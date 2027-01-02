@@ -1,89 +1,99 @@
 # Companies added
 
-- Added: 80 (76 production companies, 4 tv networks)
-- With logos: 2
-- Refreshed: 1863
+- Added: 90 (90 production companies, 0 tv networks)
+- With logos: 4
+- Refreshed: 1854
 
 ```
 id	type	name	has_logo
-325138	production_company	iLL Flow Production	no
-325139	production_company	Artfulmedia	no
-325140	production_company	North Star Studio	no
-325141	production_company	Raw Angles Films	no
-325142	production_company	Brookswood Films Ltd	no
-325143	production_company	Naked Actress	no
-325144	production_company	㈜클릭영화사	no
-325145	production_company	Change Factor	no
-325146	production_company	Eyecon	no
-325147	production_company	Superlative	no
-325148	production_company	Daf Medya Prodüksiyon	no
-325149	production_company	youtube	no
-325150	production_company	Singh Tha Theatre	no
-325151	production_company	Autoproduction Sam Benrive	no
-325152	production_company	the harris foundation	no
-325153	production_company	the richard h. driehaus foundation	no
-325154	production_company	Los Desperados	no
-325155	production_company	Shaz Productions	no
-325156	production_company	Prosperity Portal Studio	no
-325157	production_company	Legocart	no
-325158	production_company	Airo Entertainment	no
-325159	production_company	שלושה חיים בסרט	no
-325160	production_company	Svenska TV-Teatern	no
-325161	production_company	Kadokawa Anime Fund	no
-325162	production_company	Kadokawa Pictures	no
-325163	production_company	Berlin Porno	no
-325164	production_company	Fred Pinball Productions	no
-325165	production_company	Condor Films	no
-325166	production_company	Josilda da Conceição Gallery	no
-325167	production_company	Soderman Audiovisual	yes
-325168	production_company	Haruki Kadokawa Films	no
-325169	production_company	Kadokawa Haruki Office	no
-325170	production_company	Core Productions	no
-325171	production_company	Mother Productions	no
-325173	production_company	Auntie Media	no
-325174	production_company	kaimakesmovie	no
-325175	production_company	gab and kai company	no
-325176	production_company	Wizard Film Company	no
-325177	production_company	Khane-ye Film-e Iran	no
-325178	production_company	Star Film	no
-325179	production_company	The Monterey Movie Company	no
-325180	production_company	The King Center	no
-325182	production_company	ZOLA Filme	no
-325183	production_company	Cine-Passion	no
-325184	production_company	Lumiere Sudamericana S.R.L.	no
-325185	production_company	Scuare	yes
-325186	production_company	BAD BRICK	no
-325187	production_company	Krowinkel Films	no
-325188	production_company	k éditeur	no
-325189	production_company	Clube Naturista Colina do Sol	no
-325190	production_company	A+E Networks Italia	no
-325191	production_company	Screept	no
-325192	production_company	The British Film Corporation PLC	no
-325193	production_company	Dilly Dally Films	no
-325194	production_company	Purpled Orange	no
-325195	production_company	Dreaming To Death	no
-325196	production_company	Channel 4 Documentaries	no
-325197	production_company	The Coyote Group	no
-325198	production_company	Colour Palette Productions	no
-325199	production_company	Mastro Loops	no
-325200	production_company	Ko Lik Films	no
-325201	production_company	Alex Offline Productions	no
-325202	production_company	Low Brow Productions	no
-325203	production_company	La Glandula	no
-325204	production_company	Dissi Film	no
-325205	production_company	ACE Integrated	no
-325206	production_company	Jones Films	no
-325207	production_company	Rough Cut Productions.	no
-325208	production_company	Pink Penguin Filmz	no
-325209	production_company	Astranov entertainment	no
-325210	production_company	New Wave	no
-325211	production_company	Will Rogers Memorial Commission	no
-325212	production_company	Seoul Museum of Art	no
-325213	production_company	Schlock Value Films	no
-325214	production_company	Bishram Films Pvt. Ltd.	no
-325215	production_company	Sunaulo Tara Motion Pictures	no
-9928	tv_network	Aim Production	no
-9929	tv_network	Boing (FR)	no
-9930	tv_network	EBC Finance News Channel	no
-9931	tv_network	EBC News	no
+325216	production_company	Compagnie HASPOP | Cirque du Grand Lyon	no
+325217	production_company	Mr. Niche (Coldwater)	no
+325218	production_company	Karahöyük Medya Productions	no
+325219	production_company	West Coast Digital	no
+325220	production_company	Stellaire films	no
+325221	production_company	GGCU	no
+325222	production_company	Murray State University	no
+325223	production_company	Rumah Media	no
+325224	production_company	1.One Way Films	no
+325225	production_company	Show de la Baie	no
+325226	production_company	L'Association des cinéastes vietnamiens	no
+325227	production_company	Kosmic Film Productions	no
+325228	production_company	Five14 Studios	no
+325229	production_company	Green Screen Company	no
+325230	production_company	Foubro Films	no
+325231	production_company	Grant, Flory and Williams. Inc..	no
+325232	production_company	PR Production	no
+325233	production_company	NewAge Production	no
+325234	production_company	Kapihana Pictures	no
+325235	production_company	Flory Films, Inc.	no
+325236	production_company	Rapuj!	no
+325238	production_company	mesopotamia film	no
+325239	production_company	Balaidesa Skateboarding	no
+325240	production_company	FoxPhoto	no
+325241	production_company	Sugar and Grits Productions	no
+325242	production_company	studio keel	yes
+325243	production_company	Nubex	yes
+325244	production_company	VFD	no
+325245	production_company	ST Media Sdn Bhd	yes
+325246	production_company	BreathingFilms	no
+325247	production_company	The Dreamopedia	no
+325248	production_company	Two Dude Studios	no
+325249	production_company	Two Dude Studios	no
+325250	production_company	Imagicians	no
+325251	production_company	Man.Ka Movies	no
+325252	production_company	Mangoskin films	no
+325253	production_company	The Ultra Club	no
+325254	production_company	Cleveland Trust Company	no
+325255	production_company	O'Neill Brothers Productions	no
+325256	production_company	Meditatif Films	no
+325257	production_company	SBS The Feed	no
+325258	production_company	PBR Streetgang	no
+325259	production_company	Imagined Pictures	no
+325260	production_company	Rådet for Større Badesikkerhed	no
+325261	production_company	Falck A/S	no
+325262	production_company	AMFG	no
+325263	production_company	ZONA 15	no
+325264	production_company	Nartugan Film Productions	no
+325265	production_company	Yedi Deniz Düşünce Grubu	no
+325266	production_company	Roland Klick Filmproduktion	no
+325267	production_company	dffb	no
+325268	production_company	RBB	no
+325269	production_company	星麒影业	no
+325270	production_company	L.I.D Productions	no
+325271	production_company	コスプレ一本勝負	no
+325272	production_company	SilverSteel Movies	no
+325273	production_company	SilverSteel Productions	no
+325274	production_company	Humble Rat Productions	no
+325275	production_company	東日大毎国際ニュース	no
+325276	production_company	Bud Barsky Productions	no
+325277	production_company	Tokyo Angel	no
+325278	production_company	Blue Fangs Media	no
+325279	production_company	Evo filmes	no
+325280	production_company	Secret Hidden Studios	no
+325281	production_company	Nine Hats Media	no
+325282	production_company	VFX Nippon Eizou Creative.co.	no
+325283	production_company	Fantastic Museum	no
+325284	production_company	Take 10	no
+325285	production_company	Stor Fisk	no
+325286	production_company	American Family Studios	no
+325287	production_company	Pixie Skye	no
+325288	production_company	مجلس الرجال	no
+325289	production_company	Hunt cinema	no
+325290	production_company	Camound	no
+325291	production_company	Lunar Productions	no
+325292	production_company	Everything is Maya	no
+325293	production_company	Jennifer Leigh Productions	no
+325294	production_company	Menditxu	no
+325295	production_company	Looking Glass Cinema	no
+325296	production_company	Haina Films	no
+325297	production_company	Shine Peak Media	yes
+325298	production_company	Three Hills Pictures	no
+325299	production_company	Flying Steps Entertainment GmbH	no
+325300	production_company	Bee Caves Entertainment	no
+325301	production_company	Pak Tolo Production	no
+325302	production_company	Deliver Releasing	no
+325303	production_company	Oceano Producciones	no
+325304	production_company	deadAir Records	no
+325305	production_company	Qwality Films	no
+325306	production_company	Sunny Owl Pictures	no
 ```
